@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -4 130 166">
+<defs>
+ <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe58f"/><stop offset=".55" stop-color="#f7c44a"/><stop offset="1" stop-color="#e09a2b"/></linearGradient>
+ <linearGradient id="gr" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6b546"/><stop offset=".6" stop-color="#ec9a2c"/><stop offset="1" stop-color="#c97a1d"/></linearGradient>
+ <linearGradient id="gh" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd970"/><stop offset="1" stop-color="#e7a634"/></linearGradient>
+ <linearGradient id="gp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7d1226"/><stop offset=".35" stop-color="#b52038"/><stop offset="1" stop-color="#8a1429"/></linearGradient>
+ <radialGradient id="ge" cx=".45" cy=".6" r=".7"><stop offset="0" stop-color="#e6fbff"/><stop offset=".35" stop-color="#5fd0ff"/><stop offset=".8" stop-color="#1477d6"/><stop offset="1" stop-color="#0b3f8f"/></radialGradient>
+ <filter id="br" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.2"/></filter>
+</defs>
+<g stroke="#3f2209" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+ <!-- pano vermelho por trás, preso ao capacete -->
+ <path d="M15 94 C8 110 6 130 10 148 C12 155 18 158 25 155 C35 151 46 157 59 154 C72 157 83 151 93 155 C100 158 106 155 108 148 C112 130 110 110 103 94 Z" fill="url(#gp)"/>
+ <path d="M30 104 C29 120 30 140 33 157 M88 104 C89 120 88 140 85 157 M59 128 L59 157" fill="none" stroke="#5c0c1c" stroke-width="2"/>
+ <path d="M18 112 C15 126 15 140 17 152 M100 112 C103 126 103 140 101 152" fill="none" stroke="#e0566e" stroke-width="2" opacity=".8"/>
+ <!-- chifres/asas laterais -->
+ <path d="M24 2 C14 8 7 20 5 36 C3 54 3 80 4 100 C4 108 5 116 7 122 C11 118 15 112 18 104 L19 58 C17 46 17 30 20 18 C21 11 23 6 24 2 Z" fill="url(#gh)"/><path d="M 94 2 C 104 8 111 20 113 36 C 115 54 115 80 114 100 C 114 108 113 116 111 122 C 107 118 103 112 100 104 L 99 58 C 101 46 101 30 98 18 C 97 11 95 6 94 2 Z" fill="url(#gr)"/>
+ <path d="M5 52 C9 56 15 58 20 60 L20 102 C16 108 11 114 7 120 C5 100 4 76 5 52 Z" fill="#f1b440" stroke-width="2"/><path d="M 113 52 C 109 56 103 58 98 60 L 98 102 C 102 108 107 114 111 120 C 113 100 114 76 113 52 Z" fill="#d98a25" stroke-width="2"/>
+ <path d="M12 66 C16 66 18 70 18 75 C18 80 16 83 12 83 C9 83 7 80 7 75 C7 70 9 66 12 66 Z" fill="none" stroke-width="1.8"/><path d="M 106 66 C 102 66 100 70 100 75 C 100 80 102 83 106 83 C 109 83 111 80 111 75 C 111 70 109 66 106 66 Z" fill="none" stroke-width="1.8"/>
+ <!-- tiras das bochechas -->
+ <path d="M19 98 L28 102 L28 150 C27 153 26 155 25 157 C22 150 20 140 19 128 Z" fill="url(#gh)"/><path d="M 99 98 L 90 102 L 90 150 C 91 153 92 155 93 157 C 96 150 98 140 99 128 Z" fill="url(#gr)"/>
+ <!-- cúpula: metade clara e metade sombreada -->
+ <path d="M59 24 C44 24 30 32 24 46 C20 56 19 68 19.5 82 L20 98 C22 102 25 103 28 103 C36 103 45 106 51 113 C55 117 57 121 59 126 Z" fill="url(#gl)" stroke="none"/><path d="M 59 24 C 74 24 88 32 94 46 C 98 56 99 68 98.5 82 L 98 98 C 96 102 93 103 90 103 C 82 103 73 106 67 113 C 63 117 61 121 59 126 Z" fill="url(#gr)" stroke="none"/>
+ <path d="M59 24 C44 24 30 32 24 46 C20 56 19 68 19.5 82 L20 98 C22 102 25 103 28 103 C36 103 45 106 51 113 C55 117 57 121 59 126 C61 121 63 117 67 113 C73 106 82 103 90 103 C93 103 96 102 98 98 L98.5 82 C99 68 98 56 94 46 C88 32 74 24 59 24 Z" fill="none"/>
+ <!-- faixa da testa e crista -->
+ <path d="M21 63 C30 52 44 38 59 31" fill="none" stroke-width="1.8"/><path d="M 97 63 C 88 52 74 38 59 31" fill="none" stroke-width="1.8"/>
+ <path d="M59 31 C57 55 56.5 85 59 122 C61.5 85 61 55 59 31 Z" fill="#fff3b8" stroke="none" opacity=".85"/>
+ <path d="M34 40 C29 46 26 54 25 62" fill="none" stroke="#fff6cf" stroke-width="2.4" opacity=".9"/>
+ <!-- olhos azuis brilhando -->
+ <path d="M23.5 70.5 C30 68.5 38.5 75.5 40.5 88.5 C33 90.5 25.5 84.5 23.5 70.5 Z" fill="#0a1a33" stroke-width="2.2"/><path d="M 94.5 70.5 C 88 68.5 79.5 75.5 77.5 88.5 C 85 90.5 92.5 84.5 94.5 70.5 Z" fill="#0a1a33" stroke-width="2.2"/>
+ <g stroke="none"><ellipse cx="33" cy="81" rx="9" ry="7" fill="#3fc3ff" opacity=".55" filter="url(#br)"/><ellipse cx="85" cy="81" rx="9" ry="7" fill="#3fc3ff" opacity=".55" filter="url(#br)"/></g>
+ <path d="M25.8 72.6 C31 71.5 37.2 77 38.6 86.4 C32.8 87.6 27.2 83 25.8 72.6 Z" fill="url(#ge)" stroke="none"/>
+ <path d="M 92.2 72.6 C 87 71.5 80.8 77 79.4 86.4 C 85.2 87.6 90.8 83 92.2 72.6 Z" fill="url(#ge)" stroke="none"/>
+ <path d="M29.5 75.5 C31.5 77 33 79.5 34 82.5 M88.5 75.5 C86.5 77 85 79.5 84 82.5" fill="none" stroke="#ffffff" stroke-width="1.6"/>
+</g>
+</svg>
