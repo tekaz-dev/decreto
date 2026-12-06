@@ -40,7 +40,9 @@ O visual imita a tela de seleção de campeões do cliente do LoL, com a estéti
 ## Estrutura
 
 ```
-index.html              página principal (estilos e lógica)
+index.html              página principal (estrutura e estilos)
+app.js                  lógica do site
+preview.js              pré-visualização dos rascunhos do /admin
 textos.js               todos os textos da interface
 config.js               Formspree e GoatCounter (opcional)
 sons.js                 sons do cliente
@@ -95,10 +97,11 @@ Também funciona no GitHub Pages (**Settings → Pages**, branch `main`, pasta `
 
 ## Segurança
 
-- Política de segurança de conteúdo (CSP) limitando de onde o site pode carregar scripts, imagens e dados.
+- Política de segurança de conteúdo (CSP) limitando de onde o site pode carregar scripts, imagens e dados. Todo o JavaScript fica em arquivos `.js`, sem scripts nem eventos inline, então a CSP não precisa de `'unsafe-inline'` para scripts.
 - Cabeçalhos de segurança no Cloudflare: HTTPS obrigatório, bloqueio de molduras (o site não pode ser embutido em outra página) e permissões de câmera, microfone e localização desligadas.
 - Sem login, sem banco de dados e sem servidor para invadir: o site é só um conjunto de arquivos estáticos.
 - Nenhuma senha ou chave secreta no código.
+- Easter eggs pesados só baixam quando a pessoa interage com o logo, economizando dados no celular.
 - Campo escondido no formulário de coach para barrar envios de robôs.
 - O painel `/admin` fica fora dos buscadores (`noindex` e `robots.txt`).
 

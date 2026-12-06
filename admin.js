@@ -172,7 +172,7 @@
 
   /* ---------- ESCOLHA DE ITENS, FEITIÇOS E RUNAS (com ícone oficial) ---------- */
   function k(n) { return CAT.chave(n); }
-  function ico(tipo, nome) { var u = CAT.img(tipo, nome); return u ? '<img alt="" src="' + esc(u) + '" onerror="this.remove()">' : ""; }
+  function ico(tipo, nome) { var u = CAT.img(tipo, nome); return u ? '<img alt="" src="' + esc(u) + '" data-rm>' : ""; }
   function iniciais(n) { return String(n || "?").split(/\s+/).filter(function (w) { return /^[A-ZÀ-Ý]/.test(w); }).map(function (w) { return w[0]; }).join("").slice(0, 2) || "?"; }
   function slot(tipo, rotulo, nome, attrs) {
     var ok = !nome || CAT.existe(tipo, nome) || !CAT.online;
